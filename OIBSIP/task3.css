@@ -1,0 +1,137 @@
+/* task3.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  color: #1a2a44;
+  background: #f0f4f8;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('./images/thermometer2.jpg');
+  background-size: 150%;
+  background-position: center;
+}
+
+.converter-container {
+  max-width: 600px;
+  width: 90%;
+  padding: 2rem;
+}
+
+.converter-card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.converter-card h1 {
+  font-size: 2.5rem;
+  color: #e63946;
+  margin-bottom: 1.5rem;
+}
+
+.input-group {
+  margin-bottom: 1.8rem;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 1.2rem;
+  color: #2a9d8f;
+  margin-bottom: 0.5rem;
+}
+
+.input-group select,
+.input-group input {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 2px solid #e76f51;
+  border-radius: 8px;
+  background: #f1faee;
+  color: #264653;
+}
+
+.input-group select:focus,
+.input-group input:focus {
+  outline: none;
+  border-color: #f4a261;
+  box-shadow: 0 0 8px rgba(244, 162, 97, 0.5);
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background: #e76f51;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 1rem 0;
+}
+
+.cta-button:hover {
+  background: #f4a261;
+}
+
+.cta-button:disabled {
+  background: #a8a8a8;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 1.5rem;
+}
+
+.result h2 {
+  font-size: 1.8rem;
+  color: #2a9d8f;
+  margin-bottom: 0.8rem;
+}
+
+.result p {
+  font-size: 1.2rem;
+  color: #264653;
+}
+
+.error-message {
+  color: #e63946;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .converter-card h1 {
+    font-size: 1.8rem;
+  }
+  .converter-card {
+    padding: 1.5rem;
+  }
+  .input-group input,
+  .input-group select {
+    font-size: 0.9rem;
+  }
+  .cta-button {
+    font-size: 0.9rem;
+    padding: 0.7rem 1.2rem;
+  }
+  .result h2 {
+    font-size: 1.5rem;
+  }
+  .result p {
+    font-size: 1rem;
+  }
+}
